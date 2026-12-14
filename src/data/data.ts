@@ -1,6 +1,15 @@
 import { ThemaContent } from "../types/types";
-import KesyouhinKenteiLv01 from "./json/kesyouhin-kentei-lv01.json"
-import KesyouhinKenteiLv02 from "./json/kesyouhin-kentei-lv02.json"
+import PcaNetwork from "./json/pca-network.json"
+import PcaSecurity from "./json/pca-security.json"
+import PcaCompute from "./json/pca-compute.json"
+import PcaStorage from "./json/pca-storage.json"
+import PcaData from "./json/pca-data.json"
+import PcaAi from "./json/pca-ai.json"
+import PcaHaDr from "./json/pca-ha-dr.json"
+import PcaOps from "./json/pca-ops.json"
+import PcaMigration from "./json/pca-migration.json"
+import PcaDevops from "./json/pca-devops.json"
+import PcaOther from "./json/pca-other.json"
 
 const filterEmptyData = (thema: ThemaContent): ThemaContent => ({
   ...thema,
@@ -12,6 +21,15 @@ const filterEmptyData = (thema: ThemaContent): ThemaContent => ({
 });
 
 export const themaList: Array<ThemaContent> = [
-  KesyouhinKenteiLv01,
-  KesyouhinKenteiLv02
+  PcaNetwork,
+  PcaSecurity,
+  PcaCompute,
+  PcaStorage,
+  PcaData,
+  PcaAi,
+  PcaHaDr,
+  PcaOps,
+  PcaMigration,
+  PcaDevops,
+  PcaOther
 ].map(filterEmptyData);
