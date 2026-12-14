@@ -1,4 +1,4 @@
-import { Routes, Route, BrowserRouter as Router } from "react-router-dom";
+import { Routes, Route, BrowserRouter as Router } from "react-router";
 import { Home } from "./pages/home";
 import { Training } from "./pages/traning";
 import { ThemaContextProvider } from "./component/thema-provider";

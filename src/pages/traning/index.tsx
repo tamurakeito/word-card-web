@@ -64,7 +64,7 @@ export const Training = ({ mode }: { mode: ModeType }) => {
   }: {
     question: Question;
     isLast: boolean;
-    divRef: React.RefObject<HTMLDivElement>;
+    divRef: React.RefObject<HTMLDivElement | null>;
   }) => {
     const [isAnswer, setIsAnswer] = useState(false);
     const [isHidden, setIsHidden] = useState(false);
