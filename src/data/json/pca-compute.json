@@ -462,6 +462,18 @@
       "answer": [
         "容量とは別に、IOPS やスループットを指定して買える Compute Engine のブロック ストレージ。"
       ]
+    },
+    {
+      "question": "カスタム マシンタイプ",
+      "answer": [
+        "vCPU の数とメモリの量を、ワークロードに合わせて自分で決めて作る Compute Engine のマシンタイプ。"
+      ]
+    },
+    {
+      "question": "Bare Metal Solution",
+      "answer": [
+        "Google Cloud のリージョンの近くに置かれた専用の物理サーバーを借りて、Oracle などの特殊なワークロードを動かすサービス。"
+      ]
     }
   ]
 }

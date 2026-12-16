@@ -222,6 +222,18 @@
       "answer": [
         "画面上でデータの中身を見ながら、クレンジングや前処理の手順（レシピ）を作るデータ準備ツール。実行には Dataflow を使う。"
       ]
+    },
+    {
+      "question": "Analytics Hub（BigQuery sharing）",
+      "answer": [
+        "BigQuery のデータセットを、コピーせずに組織の内外へ安全に共有するための仕組み。"
+      ]
+    },
+    {
+      "question": "BigQuery Omni",
+      "answer": [
+        "AWS や Azure にあるデータを、データを動かさずに BigQuery から分析できる機能。"
+      ]
     }
   ]
 }

@@ -516,6 +516,18 @@
       "answer": [
         "Google Cloud の外（他のクラウドやオンプレミス）にあるサーバーを、Cloud CDN のキャッシュ元にする構成。"
       ]
+    },
+    {
+      "question": "Network Connectivity Center",
+      "answer": [
+        "オンプレミス・他のクラウド・VPC どうしの接続を、ハブとスポークの形で1か所から管理するサービス。"
+      ]
+    },
+    {
+      "question": "Cross-Cloud Interconnect",
+      "answer": [
+        "Google Cloud と他のクラウド（AWS・Azure など）を、専用の物理回線で直接つなぐサービス。"
+      ]
     }
   ]
 }

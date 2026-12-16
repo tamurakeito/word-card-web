@@ -162,6 +162,72 @@
       "answer": [
         "CapEx は機器購入のような先行投資（設備投資）、OpEx は使った分だけ払う運用費。"
       ]
+    },
+    {
+      "question": "機能要件と非機能要件",
+      "answer": [
+        "システムが何をするか（機能）の要件と、速さ・可用性・安全性などどれだけうまく動くか（品質）の要件。"
+      ]
+    },
+    {
+      "question": "KPI（重要業績評価指標）",
+      "answer": [
+        "目標に向けて進んでいるかを測るために選んだ、数値で表せる指標。"
+      ]
+    },
+    {
+      "question": "ROI（投資利益率）",
+      "answer": [
+        "投資した金額に対して、どれだけの利益が得られたかを表す割合。"
+      ]
+    },
+    {
+      "question": "ワークロードの扱い方（build / buy / modify / deprecate）",
+      "answer": [
+        "既存のワークロードごとに、作り直す・製品を買う・手を加えて使う・廃止する、のどれにするかを決める考え方。"
+      ]
+    },
+    {
+      "question": "オペレーショナル エクセレンス（Well-Architected Framework）",
+      "answer": [
+        "システムを効率よく運用・監視・改善し続けることを扱う、Well-Architected Framework の柱の1つ。"
+      ]
+    },
+    {
+      "question": "セキュリティ（Well-Architected Framework）",
+      "answer": [
+        "データ・ID・システムを守る設計を扱う、Well-Architected Framework の柱の1つ。"
+      ]
+    },
+    {
+      "question": "信頼性（Well-Architected Framework）",
+      "answer": [
+        "障害に強く、決めた水準で動き続けるシステムの設計を扱う、Well-Architected Framework の柱の1つ。"
+      ]
+    },
+    {
+      "question": "コスト最適化（Well-Architected Framework）",
+      "answer": [
+        "費用を把握し、使う資源に見合った支出にする設計を扱う、Well-Architected Framework の柱の1つ。"
+      ]
+    },
+    {
+      "question": "パフォーマンス最適化（Well-Architected Framework）",
+      "answer": [
+        "資源を効率よく使い、必要な速さと規模を出す設計を扱う、Well-Architected Framework の柱の1つ。"
+      ]
+    },
+    {
+      "question": "変更管理（チェンジ マネジメント）",
+      "answer": [
+        "新しい仕組みややり方を組織に根づかせるために、人と組織の移行を計画して進める取り組み。"
+      ]
+    },
+    {
+      "question": "ステークホルダー管理",
+      "answer": [
+        "プロジェクトに関わる人や部門の関心と影響力を把握し、合意をつくりながら進める取り組み。"
+      ]
     }
   ]
 }

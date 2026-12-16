@@ -288,6 +288,54 @@
       "answer": [
         "自分で書いた学習コードをコンテナで動かし、モデルを自由に作る Agent Platform の機能。"
       ]
+    },
+    {
+      "question": "Cloud Translation API",
+      "answer": [
+        "文章をほかの言語に翻訳する、事前トレーニング済みの API。"
+      ]
+    },
+    {
+      "question": "Video Intelligence API",
+      "answer": [
+        "動画の中の物体・場面の切り替わり・文字などを検出する、事前トレーニング済みの API。"
+      ]
+    },
+    {
+      "question": "Text-to-Speech",
+      "answer": [
+        "文字を自然な音声に変える、事前トレーニング済みの API。"
+      ]
+    },
+    {
+      "question": "Imagen",
+      "answer": [
+        "文章の指示から画像を作ったり編集したりする、Google の画像生成モデル。"
+      ]
+    },
+    {
+      "question": "Vertex AI Search（エンタープライズ検索）",
+      "answer": [
+        "社内の文書やサイトなどのデータを対象に、検索や生成 AI の回答をアプリに組み込めるマネージドの検索サービス。"
+      ]
+    },
+    {
+      "question": "Conversational Agents（Dialogflow CX）",
+      "answer": [
+        "問い合わせ対応などの、文字や音声で会話するエージェントを作るためのサービス。"
+      ]
+    },
+    {
+      "question": "エンベディング（埋め込み）",
+      "answer": [
+        "文章や画像の意味を、数値の並び（ベクトル）で表したもの。"
+      ]
+    },
+    {
+      "question": "ベクトル検索（Vector Search）",
+      "answer": [
+        "エンベディングどうしの近さを比べて、意味の似たデータを高速に探す仕組み。"
+      ]
     }
   ]
 }
