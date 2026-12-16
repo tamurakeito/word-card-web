@@ -128,9 +128,9 @@
       ]
     },
     {
-      "question": "Cloud SQL Enterprise Plus の DR 機能",
+      "question": "Cloud SQL Enterprise Plus の高度な DR（advanced disaster recovery）",
       "answer": [
-        "Enterprise Plus エディションで、別リージョンのレプリカを DR 用に指定し、リージョン間の切り替えと切り戻しを簡単に行える機能。"
+        "Enterprise Plus エディションで別リージョンの DR レプリカを指定し、障害時のレプリカ フェイルオーバーと、データを失わない切り替え（スイッチオーバー）を行える機能。"
       ]
     },
     {

@@ -224,7 +224,7 @@
       ]
     },
     {
-      "question": "Analytics Hub（BigQuery sharing）",
+      "question": "BigQuery sharing（旧 Analytics Hub）",
       "answer": [
         "BigQuery のデータセットを、コピーせずに組織の内外へ安全に共有するための仕組み。"
       ]
