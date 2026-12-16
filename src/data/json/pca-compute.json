@@ -438,6 +438,30 @@
       "answer": [
         "決まった時刻やくり返しで Job を起動する Kubernetes のリソース。"
       ]
+    },
+    {
+      "question": "securityContext",
+      "answer": [
+        "Kubernetes で、Pod やコンテナをどのユーザー・グループ・権限で動かすかを決める設定。"
+      ]
+    },
+    {
+      "question": "特権付きコンテナ（privileged コンテナ）",
+      "answer": [
+        "ホストの OS とほぼ同じ強い権限で動くコンテナ。"
+      ]
+    },
+    {
+      "question": "自動修復の初期遅延（initial delay）",
+      "answer": [
+        "MIG で新しい VM が起動してから、自動修復のヘルスチェックの判定を始めるまでの待ち時間。"
+      ]
+    },
+    {
+      "question": "Hyperdisk",
+      "answer": [
+        "容量とは別に、IOPS やスループットを指定して買える Compute Engine のブロック ストレージ。"
+      ]
     }
   ]
 }

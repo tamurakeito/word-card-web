@@ -762,6 +762,18 @@
       "answer": [
         "サービス アカウントの作成・キー発行・権限借用ができる人を絞ること。"
       ]
+    },
+    {
+      "question": "IAP コネクタ",
+      "answer": [
+        "Google Cloud の外（オンプレミスなど）にある Web アプリを、IAP で守れるようにする仕組み。"
+      ]
+    },
+    {
+      "question": "組織の閲覧者（roles/resourcemanager.organizationViewer）",
+      "answer": [
+        "組織そのものの情報を見ることだけを許す、Resource Manager の IAM ロール。"
+      ]
     }
   ]
 }
